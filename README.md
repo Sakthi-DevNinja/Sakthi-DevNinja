@@ -9,7 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-iamsakthi.in-0F2027?style=for-the-badge&logo=googlechrome&logoColor=00E5FF)](https://iamsakthi.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakthivel-dev)
 [![GitHub](https://img.shields.io/badge/GitHub-Sakthi--DevNinja-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sakthi-DevNinja)
-[![Email](https://img.shields.io/badge/Email-vel8679%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamsakthi.dev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-iamsakthi.dev%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamsakthi.dev@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Sakthi-DevNinja&color=0F2027&style=flat-square&label=PROFILE+VIEWS)
 
@@ -144,7 +144,7 @@ Custom themes & plugins, responsive and SEO-optimized, for multiple clients.
 
 [![Portfolio](https://img.shields.io/badge/-Portfolio-0F2027?style=flat-square&logo=googlechrome&logoColor=00E5FF)](https://iamsakthi.in)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakthivel-dev)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vel8679@gmail.com)
+[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:iamsakthi.dev@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=100&section=footer" width="100%"/>
 
