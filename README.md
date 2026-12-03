@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=220&section=header&text=Sakthivel%20S&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20UI%2FUX%20Specialist%20%7C%20Full%20Stack%20Developer&descSize=20&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=220&section=header&text=Sakthivel%20S&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Frontend%20%26%20UI%2FUX&descSize=20&descAlignY=58" width="100%"/>
 
-<a href="https://iamsakthi.in"><img src="https://readme-typing-svg.demolab.com/?lines=Building+scalable+ERP+%26+SaaS+platforms;Design+systems+%E2%86%92+production+code;API+architecture+%2B+SQL+optimization;Always+shipping,+always+learning&font=Fira+Code&center=true&width=560&height=45&color=2C5364&vCenter=true&size=20&pause=1500"/></a>
+<a href="https://iamsakthi.in"><img src="https://readme-typing-svg.demolab.com/?lines=I+design+it.+I+build+it.;Figma+%E2%86%92+production+code;Full+stack%3A+JavaScript+%C2%B7+PHP+%C2%B7+MySQL+%C2%B7+REST+APIs;Always+shipping,+always+learning&font=Fira+Code&center=true&width=560&height=45&color=2C5364&vCenter=true&size=20&pause=1500"/></a>
 
 <br/>
 
@@ -19,21 +19,21 @@
 
 ```
 > who am i
-Senior UI/UX Specialist & Full Stack Developer, 3+ yrs, ERP/SaaS focus
-Stack: PHP · MySQL · React · REST APIs · Figma → Code
-Currently: architecting UI/UX + backend for enterprise ERP systems
+Full Stack Developer · Frontend & UI/UX · 3.7 yrs in ERP & SaaS products
+Stack: JavaScript · PHP · MySQL · REST APIs · Figma → Code
+Now:   learning React + TypeScript · open to Full Stack / Frontend roles (Bengaluru)
 ```
 
 <br/>
 
 ## 🧠 About
 
-I design and build the systems behind ERP and SaaS platforms — from Figma prototypes to production interfaces, backed by solid API architecture, custom session handling, and optimized SQL.
+I design and build web applications for real business workflows — from Figma screens to production interfaces, backed by clean APIs and optimized SQL. For 3 years 8 months I worked on an enterprise ERP platform used by 25+ companies, as the only UI developer on the team, and grew from UI/UX into full stack development.
 
-- 🎨 &nbsp;Leading UI/UX for enterprise ERP modules
-- ⚙️ &nbsp;Backend integration — API logic, session handling, SQL joins & query optimization
-- 🌱 &nbsp;Sharpening design-to-code workflows and accessibility practices
-- 🤝 &nbsp;Open to collaboration & professional opportunities
+- 🎨 &nbsp;Designed and built UI for ERP modules, dashboards and mobile-first web apps
+- ⚙️ &nbsp;Built APIs with dynamic filters, validation and JSON responses on a PHP MVC architecture
+- 🌱 &nbsp;Currently learning React, TypeScript and system design
+- 🤝 &nbsp;Open to Full Stack, Frontend and UI/UX developer roles
 
 <br/> 
 
@@ -41,7 +41,7 @@ I design and build the systems behind ERP and SaaS platforms — from Figma prot
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,jquery,php,mysql,figma,xd,wordpress,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,tailwind,jquery,php,mysql,figma,xd,git&theme=dark" />
 
 </div>
 
@@ -54,8 +54,8 @@ I design and build the systems behind ERP and SaaS platforms — from Figma prot
 **Frontend**
 ```
 HTML5 · CSS3 · JavaScript
-React.js · Bootstrap
-Tailwind CSS · jQuery/AJAX
+jQuery/AJAX · Bootstrap
+React · TypeScript (learning)
 ```
 
 </td>
@@ -63,8 +63,8 @@ Tailwind CSS · jQuery/AJAX
 
 **Backend**
 ```
-PHP · MySQL
-RESTful APIs · CURL
+PHP (MVC) · MySQL
+RESTful APIs · cURL
 Session Management
 ```
 
@@ -74,8 +74,8 @@ Session Management
 **UI/UX & Tools**
 ```
 Figma · Adobe XD
-WordPress · Git
-Design Systems
+Responsive Design · PWA
+Git
 ```
 
 </td>
@@ -90,30 +90,30 @@ Design Systems
 <tr>
 <td width="50%">
 
-### 🏢 ERP Module Engineering
-Designed & built modules within an Office Integrated Management System (OIMS) — UI/UX, backend logic, and reporting end-to-end.
+### 🎫 Ticket Management System
+Customer support tickets with list and Kanban views, filters, activity logs and a chat view built from scratch inside each ticket. Full stack.
 </td>
 <td width="50%">
 
-### 📊 Reporting & Analytics
-Built an automated reporting engine with dynamic templates and interactive charts/dashboards.
+### ⏱️ Time Tracking & Analytics
+Activity-level time logs with drill-down reports by person, customer and ticket. Tracked 3,900+ hours in 2025. Full stack.
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### 🔌 API Architecture
-Designed & documented secure RESTful APIs with structured server-side logic.
+### 📱 Field Service Mobile Web App
+Mobile-first app for 100+ technicians: GPS check-in, checklists, visit reports, expenses and OTP-based job closing.
 </td>
 <td width="50%">
 
-### 🌐 WordPress Client Builds
-Custom themes & plugins, responsive and SEO-optimized, for multiple clients.
+### 🌐 Restaurant Website — <a href="https://www.saporitosonline.com">live</a>
+Responsive site synced with an admin menu system. Lighthouse: 97 Performance, 100 SEO.
 </td>
 </tr>
 </table>
 
-<sub>💡 Pin your top repos on your GitHub profile — they'll surface here as live cards.</sub>
+<sub>Most of my professional work is B2B and confidential, so source code and screenshots are not shared here.</sub>
 
 <br/>
 
