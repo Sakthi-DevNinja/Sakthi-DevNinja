@@ -1,151 +1,73 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=220&section=header&text=Sakthivel%20S&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Frontend%20%26%20UI%2FUX&descSize=20&descAlignY=58" width="100%"/>
-
-<a href="https://iamsakthi.in"><img src="https://readme-typing-svg.demolab.com/?lines=I+design+it.+I+build+it.;Figma+%E2%86%92+production+code;Full+stack%3A+JavaScript+%C2%B7+PHP+%C2%B7+MySQL+%C2%B7+REST+APIs;Always+shipping,+always+learning&font=Fira+Code&center=true&width=560&height=45&color=2C5364&vCenter=true&size=20&pause=1500"/></a>
+<a href="https://iamsakthi.in"><img src="assets/header.svg" width="100%" alt="Sakthivel S — Full Stack Developer · Frontend & UI/UX · I design it. I build it."/></a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-iamsakthi.in-0F2027?style=for-the-badge&logo=googlechrome&logoColor=00E5FF)](https://iamsakthi.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakthivel-dev)
-[![GitHub](https://img.shields.io/badge/GitHub-Sakthi--DevNinja-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sakthi-DevNinja)
-[![Email](https://img.shields.io/badge/Email-iamsakthi.dev%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamsakthi.dev@gmail.com)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Sakthi-DevNinja&color=0F2027&style=flat-square&label=PROFILE+VIEWS)
+<a href="https://iamsakthi.in"><img src="https://img.shields.io/badge/Portfolio-iamsakthi.in-0B132B?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/sakthivel-dev"><img src="https://img.shields.io/badge/LinkedIn-sakthivel--dev-0B132B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+<a href="mailto:iamsakthi.dev@gmail.com"><img src="https://img.shields.io/badge/Email-iamsakthi.dev@gmail.com-0B132B?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Email"/></a>
 
 </div>
 
 <br/>
 
-```
-> who am i
-Full Stack Developer · Frontend & UI/UX · 3.7 yrs in ERP & SaaS products
-Stack: JavaScript · PHP · MySQL · REST APIs · Figma → Code
-Now:   learning React + TypeScript · open to Full Stack / Frontend roles (Bengaluru)
-```
+<img src="assets/stats.svg" width="100%" alt="3.7 yrs building ERP & SaaS products · 25+ companies on the platform · 100+ field technicians served · 3,900+ hours tracked in 2025"/>
 
 <br/>
 
-## 🧠 About
+<img src="assets/sec-about.svg" width="100%" alt="01 About"/>
 
-I design and build web applications for real business workflows — from Figma screens to production interfaces, backed by clean APIs and optimized SQL. For 3 years 8 months I worked on an enterprise ERP platform used by 25+ companies, as the only UI developer on the team, and grew from UI/UX into full stack development.
+I design and build web applications for real business workflows — from Figma screens to production interfaces, backed by clean APIs and optimized SQL. For **3 years 8 months** I worked on an enterprise ERP platform used by **25+ companies**, as the only UI developer on the team, and grew from UI/UX into full stack development.
 
-- 🎨 &nbsp;Designed and built UI for ERP modules, dashboards and mobile-first web apps
-- ⚙️ &nbsp;Built APIs with dynamic filters, validation and JSON responses on a PHP MVC architecture
-- 🌱 &nbsp;Currently learning React, TypeScript and system design
-- 🤝 &nbsp;Open to Full Stack, Frontend and UI/UX developer roles
+- **Design → Code** &nbsp;·&nbsp; UI for ERP modules, dashboards and mobile-first web apps, from Figma to production
+- **Full stack** &nbsp;·&nbsp; APIs with dynamic filters, validation and JSON responses on a PHP MVC architecture
+- **Learning** &nbsp;·&nbsp; React, TypeScript and system design
+- **Looking for** &nbsp;·&nbsp; Full Stack, Frontend and UI/UX developer roles in Bengaluru
 
-<br/> 
+<br/>
 
-## 🛠️ Tech Stack
+<img src="assets/sec-stack.svg" width="100%" alt="02 Tech Stack"/>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,tailwind,jquery,php,mysql,figma,xd,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,tailwind,jquery,php,mysql,figma,xd,git&theme=dark&perline=13" alt="HTML, CSS, JavaScript, TypeScript, React, Bootstrap, Tailwind, jQuery, PHP, MySQL, Figma, Adobe XD, Git"/>
+
+<br/><br/>
+
+| Frontend | Backend | UI/UX & Tools |
+|:--|:--|:--|
+| HTML5 · CSS3 · JavaScript | PHP (MVC) · MySQL | Figma · Adobe XD |
+| jQuery / AJAX · Bootstrap | RESTful APIs · cURL | Responsive Design · PWA |
+| React · TypeScript *(learning)* | Session Management | Git |
 
 </div>
 
 <br/>
 
-<table align="center">
-<tr>
-<td valign="top" width="33%">
+<img src="assets/sec-work.svg" width="100%" alt="03 Featured Work"/>
 
-**Frontend**
-```
-HTML5 · CSS3 · JavaScript
-jQuery/AJAX · Bootstrap
-React · TypeScript (learning)
-```
+<p align="center">
+<img src="assets/work-ticket.svg" width="49%" alt="Ticket Management System — list & Kanban views, filters, activity logs and in-ticket chat. Full stack."/>
+<img src="assets/work-time.svg" width="49%" alt="Time Tracking & Analytics — activity-level time logs with drill-down reports. Full stack."/>
+</p>
+<p align="center">
+<img src="assets/work-field.svg" width="49%" alt="Field Service App — mobile-first app for 100+ technicians: GPS check-in, checklists, visit reports, expenses, OTP job closing."/>
+<a href="https://www.saporitosonline.com"><img src="assets/work-restaurant.svg" width="49%" alt="Restaurant Website — responsive site with admin menu system. Lighthouse 97 Performance, 100 SEO."/></a>
+</p>
 
-</td>
-<td valign="top" width="33%">
-
-**Backend**
-```
-PHP (MVC) · MySQL
-RESTful APIs · cURL
-Session Management
-```
-
-</td>
-<td valign="top" width="33%">
-
-**UI/UX & Tools**
-```
-Figma · Adobe XD
-Responsive Design · PWA
-Git
-```
-
-</td>
-</tr>
-</table>
+<p align="center"><sub>Most of my professional work is B2B and confidential, so source code and screenshots are not shared here.</sub></p>
 
 <br/>
 
-## 📌 Featured Work
+<img src="assets/sec-connect.svg" width="100%" alt="04 Let's Connect"/>
 
-<table align="center">
-<tr>
-<td width="50%">
-
-### 🎫 Ticket Management System
-Customer support tickets with list and Kanban views, filters, activity logs and a chat view built from scratch inside each ticket. Full stack.
-</td>
-<td width="50%">
-
-### ⏱️ Time Tracking & Analytics
-Activity-level time logs with drill-down reports by person, customer and ticket. Tracked 3,900+ hours in 2025. Full stack.
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 📱 Field Service Mobile Web App
-Mobile-first app for 100+ technicians: GPS check-in, checklists, visit reports, expenses and OTP-based job closing.
-</td>
-<td width="50%">
-
-### 🌐 Restaurant Website — <a href="https://www.saporitosonline.com">live</a>
-Responsive site synced with an admin menu system. Lighthouse: 97 Performance, 100 SEO.
-</td>
-</tr>
-</table>
-
-<sub>Most of my professional work is B2B and confidential, so source code and screenshots are not shared here.</sub>
-
-<br/>
-
-## 📊 GitHub Stats
+<a href="mailto:iamsakthi.dev@gmail.com"><img src="assets/footer.svg" width="100%" alt="Have a product to build? Let's talk. iamsakthi.dev@gmail.com · iamsakthi.in"/></a>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sakthi-DevNinja&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakthi-DevNinja&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sakthi-DevNinja&theme=tokyonight&hide_border=true&background=0D1117" height="165"/>
-
-</div>
-
 <br/>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sakthi-DevNinja&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="90%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### 📫 Let's build something
-
-[![Portfolio](https://img.shields.io/badge/-Portfolio-0F2027?style=flat-square&logo=googlechrome&logoColor=00E5FF)](https://iamsakthi.in)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakthivel-dev)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:iamsakthi.dev@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=100&section=footer" width="100%"/>
+<img src="https://komarev.com/ghpvc/?username=Sakthi-DevNinja&color=0B132B&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
