@@ -2,7 +2,7 @@
 
 **Full Stack Developer | Frontend & UI/UX**
 
-I'm a Full Stack Developer from Krishnagiri, Tamil Nadu, with 3.7 years of experience building ERP and SaaS products. Open to work in Bengaluru.
+I'm a Full Stack Developer from Krishnagiri, Tamil Nadu, with 3 years 8 months of experience building ERP and SaaS products. Open to work in Bengaluru.
 
 [Portfolio](https://iamsakthi.in/) · [LinkedIn](https://www.linkedin.com/in/sakthivel-dev) · [Email](mailto:iamsakthi.dev@gmail.com)
 
@@ -12,7 +12,7 @@ I'm a Full Stack Developer from Krishnagiri, Tamil Nadu, with 3.7 years of exper
 
 <img src="assets/sec-about.svg" width="100%" alt="About"/>
 
-I design and build web applications for real business workflows — from Figma screens to production interfaces, backed by clean APIs and optimized SQL. For **3.7 years** I worked on an enterprise ERP platform used by **25+ companies**, as the only UI developer on the team, and grew from UI/UX into full stack development.
+I design and build web applications for real business workflows — from Figma screens to production interfaces, backed by clean APIs and optimized SQL. For **3 years 8 months** I worked on an enterprise ERP platform used by **25+ companies**, as the only UI developer on the team, and grew from UI/UX into full stack development.
 
 - **Design → Code** &nbsp;·&nbsp; UI for ERP modules, dashboards and mobile-first web apps, from Figma to production
 - **Full stack** &nbsp;·&nbsp; APIs with dynamic filters, validation and JSON responses on a PHP MVC architecture
