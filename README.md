@@ -1,24 +1,18 @@
-<div align="center">
+# Sakthivel S
 
-<a href="https://iamsakthi.in"><img src="assets/header.svg" width="100%" alt="Sakthivel S — Full Stack Developer · Frontend & UI/UX · I design it. I build it."/></a>
+**Full Stack Developer | Frontend & UI/UX**
 
-<br/>
+I'm a Full Stack Developer from Krishnagiri, Tamil Nadu, with 3.7 years of experience building ERP and SaaS products. Open to work in Bengaluru.
 
-<a href="https://iamsakthi.in"><img src="https://img.shields.io/badge/Portfolio-iamsakthi.in-0B132B?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/sakthivel-dev"><img src="https://img.shields.io/badge/LinkedIn-sakthivel--dev-0B132B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
-<a href="mailto:iamsakthi.dev@gmail.com"><img src="https://img.shields.io/badge/Email-iamsakthi.dev@gmail.com-0B132B?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Email"/></a>
+[Portfolio](https://iamsakthi.in/) · [LinkedIn](https://www.linkedin.com/in/sakthivel-dev) · [Email](mailto:iamsakthi.dev@gmail.com)
 
-</div>
+<a href="https://iamsakthi.in/"><img src="assets/header.svg" width="100%" alt="Sakthivel S, Full Stack Developer"/></a>
 
 <br/>
 
-<img src="assets/stats.svg" width="100%" alt="3.7 yrs building ERP & SaaS products · 25+ companies on the platform · 100+ field technicians served · 3,900+ hours tracked in 2025"/>
+<img src="assets/sec-about.svg" width="100%" alt="About"/>
 
-<br/>
-
-<img src="assets/sec-about.svg" width="100%" alt="01 About"/>
-
-I design and build web applications for real business workflows — from Figma screens to production interfaces, backed by clean APIs and optimized SQL. For **3 years 8 months** I worked on an enterprise ERP platform used by **25+ companies**, as the only UI developer on the team, and grew from UI/UX into full stack development.
+I design and build web applications for real business workflows — from Figma screens to production interfaces, backed by clean APIs and optimized SQL. For **3.7 years** I worked on an enterprise ERP platform used by **25+ companies**, as the only UI developer on the team, and grew from UI/UX into full stack development.
 
 - **Design → Code** &nbsp;·&nbsp; UI for ERP modules, dashboards and mobile-first web apps, from Figma to production
 - **Full stack** &nbsp;·&nbsp; APIs with dynamic filters, validation and JSON responses on a PHP MVC architecture
@@ -27,7 +21,7 @@ I design and build web applications for real business workflows — from Figma s
 
 <br/>
 
-<img src="assets/sec-stack.svg" width="100%" alt="02 Tech Stack"/>
+<img src="assets/sec-stack.svg" width="100%" alt="Tech stack"/>
 
 <div align="center">
 
@@ -45,29 +39,35 @@ I design and build web applications for real business workflows — from Figma s
 
 <br/>
 
-<img src="assets/sec-work.svg" width="100%" alt="03 Featured Work"/>
+<img src="assets/sec-work.svg" width="100%" alt="Featured work"/>
 
-<p align="center">
-<img src="assets/work-ticket.svg" width="49%" alt="Ticket Management System — list & Kanban views, filters, activity logs and in-ticket chat. Full stack."/>
-<img src="assets/work-time.svg" width="49%" alt="Time Tracking & Analytics — activity-level time logs with drill-down reports. Full stack."/>
-</p>
-<p align="center">
-<img src="assets/work-field.svg" width="49%" alt="Field Service App — mobile-first app for 100+ technicians: GPS check-in, checklists, visit reports, expenses, OTP job closing."/>
-<a href="https://www.saporitosonline.com"><img src="assets/work-restaurant.svg" width="49%" alt="Restaurant Website — responsive site with admin menu system. Lighthouse 97 Performance, 100 SEO."/></a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>Ticket Management &amp; Support System</b><br/><br/>
+<img src="assets/work-ticket.svg" width="100%" alt="List and Kanban views, filters, activity logs and in-ticket chat. Full stack."/>
+</td>
+<td width="50%" valign="top">
+<b>Time Tracking &amp; Analytics Module</b><br/><br/>
+<img src="assets/work-time.svg" width="100%" alt="Activity-level time logs with drill-down reports. Full stack."/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Field Service Mobile Web App</b><br/><br/>
+<img src="assets/work-field.svg" width="100%" alt="Mobile-first app for technicians: GPS check-in, checklists, visit reports, expenses and OTP job closing."/>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://www.saporitosonline.com">Restaurant Website &amp; Menu Management System</a></b><br/><br/>
+<a href="https://www.saporitosonline.com"><img src="assets/work-restaurant.svg" width="100%" alt="Responsive restaurant website with an admin menu system. Lighthouse 97 Performance, 100 SEO."/></a>
+</td>
+</tr>
+</table>
 
 <p align="center"><sub>Most of my professional work is B2B and confidential, so source code and screenshots are not shared here.</sub></p>
 
 <br/>
 
-<img src="assets/sec-connect.svg" width="100%" alt="04 Let's Connect"/>
+<img src="assets/sec-connect.svg" width="100%" alt="Let's connect"/>
 
 <a href="mailto:iamsakthi.dev@gmail.com"><img src="assets/footer.svg" width="100%" alt="Have a product to build? Let's talk. iamsakthi.dev@gmail.com · iamsakthi.in"/></a>
-
-<div align="center">
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Sakthi-DevNinja&color=0B132B&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
-
-</div>
